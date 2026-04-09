@@ -19,9 +19,6 @@ jobs:
           java-version: '11'
           distribution: 'temurin'
 
-      - name: Setup Gradle
-        uses: actions/setup-gradle@v3
-
       - name: Read version
         id: version
         run: |
